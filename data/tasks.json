@@ -1,0 +1,39 @@
+[
+  {
+    "id": "878ed717-df13-462a-8951-c88fbd0167ea",
+    "title": "My first task",
+    "description": "optional",
+    "completed": true,
+    "updatedAt": 1756977965008,
+    "deleted": true
+  },
+  {
+    "id": "1abaef09-b9e0-4a43-847c-13e00f1ca3a5",
+    "title": "Another task",
+    "completed": true,
+    "updatedAt": 1756978179891,
+    "deleted": true
+  },
+  {
+    "id": "<taskId>",
+    "title": "",
+    "description": null,
+    "completed": false,
+    "deleted": true,
+    "updatedAt": 1756978439025
+  },
+  {
+    "id": "b575b7c6-b83b-4935-9214-d277b124c828",
+    "title": "Buy Milk",
+    "completed": true,
+    "updatedAt": 1756996626255,
+    "deleted": false
+  },
+  {
+    "id": "0d581ff6-e491-42be-949f-c484bc68a6f9",
+    "title": "Buy Milk",
+    "completed": false,
+    "updatedAt": 1756996966164,
+    "deleted": false
+  }
+]
